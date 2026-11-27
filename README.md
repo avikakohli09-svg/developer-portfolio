@@ -1,6 +1,6 @@
 cat > README.md << 'RDEOF'
 
-# [Your Full Name] — Developer Portfolio
+#Avika Kohli — Developer Portfolio
 
 > B.Tech CSE Student | K.R. Mangalam University, Gurugram | Batch 2024-28
 
@@ -12,11 +12,11 @@ cat > README.md << 'RDEOF'
 
 |------------|-------------|------------|--------|
 
-| [cse103-lab-LAB3](https://github.com/[username]/cse103-lab-LAB3) | CSE103 lab — Git, APIs, Shell scripting |
+| [cse103-lab-LAB3](https://github.com/avikakohli09-svg/cse103-lab-LAB3) | CSE103 lab — Git, APIs, Shell scripting |
 
 Git, Python, Bash | Active |
 
-| [developer-portfolio](https://github.com/[username]/developer-portfolio) | This portfolio index | Markdown | Active
+| [developer-portfolio](https://github.com/avikakohli09-svg/developer-portfolio) | This portfolio index | Markdown | Active
 
 |
 
